@@ -1,0 +1,10 @@
+HƯỚNG DẪN CÀI APP "TRÒ CHƠI TƯ DUY CHO BÉ" (bản v3)
+
+1) Giải nén (unzip) file này ra một thư mục.
+2) Cách 1 — Cài trực tiếp trên điện thoại Android (Chrome):
+   - Mở file index.html bằng Chrome (hoặc đưa cả thư mục lên GitHub Pages rồi mở link).
+   - Bấm nút "Cài app" trong app (thanh ⚙️ dưới cùng) hoặc menu ⋮ của Chrome → "Thêm vào màn hình chính".
+3) Cách 2 — Mở ngay: bấm đúp index.html để chơi trên máy tính/điện thoại (không cần mạng sau lần đầu nếu đã cài).
+
+Trong thư mục cần có đủ: index.html, manifest.json, sw.js, icon-192.png, icon-512.png
+App chạy offline sau lần mở đầu tiên có mạng. Tiến độ của bé lưu ngay trên máy.
